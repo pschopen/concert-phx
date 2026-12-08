@@ -1,14 +1,14 @@
 # Concert-PHX
 
-[![Release](https://img.shields.io/github/v/release/pschopen/concertphx?include_prereleases)](https://github.com/pschopen/concertphx/releases)
-[![Build](https://github.com/pschopen/concertphx/actions/workflows/build.yml/badge.svg)](https://github.com/pschopen/concertphx/actions/workflows/build.yml)
+[![Release](https://img.shields.io/github/v/release/pschopen/concert-phx?include_prereleases)](https://github.com/pschopen/concert-phx/releases)
+[![Build](https://github.com/pschopen/concert-phx/actions/workflows/build.yml/badge.svg)](https://github.com/pschopen/concert-phx/actions/workflows/build.yml)
 [![License: GPL v3](https://img.shields.io/badge/license-GPLv3-blue.svg)](LICENSE)
 
 **Concert-PHX** is an open source algorithmic reverb (VST3, AU, LV2 and standalone for macOS, Windows and Linux)
 with plate, chamber and hall engines, shaped early reflections and attack, a five-band EQ with cut filter and
 117 factory presets. It belongs to the Concert family of reverbs ([Concert7](https://github.com/pschopen/concert7)).
 
-> **Beta:** 0.1.0-beta. Please report problems in the [issue tracker](https://github.com/pschopen/concertphx/issues).
+> **Beta:** 0.1.0-beta. Please report problems in the [issue tracker](https://github.com/pschopen/concert-phx/issues).
 
 ![Concert-PHX](doc/concertphx.png)
 
@@ -45,7 +45,7 @@ trademark of its owner and is named here only to describe the aim of the project
 
 ## Download and installation
 
-Get the files from the [releases page](https://github.com/pschopen/concertphx/releases).
+Get the files from the [releases page](https://github.com/pschopen/concert-phx/releases).
 
 | System | File | Contents |
 | --- | --- | --- |
@@ -86,8 +86,8 @@ or GCC / Clang (Linux). JUCE 8.0.15 is downloaded by CMake on the first configur
 a copy is there).
 
 ```bash
-git clone https://github.com/pschopen/concertphx.git
-cd concertphx
+git clone https://github.com/pschopen/concert-phx.git
+cd concert-phx
 cmake -B build -DCMAKE_BUILD_TYPE=Release
 cmake --build build --config Release --parallel
 ```

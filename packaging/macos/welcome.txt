@@ -7,7 +7,7 @@ filter and 117 factory presets. User presets and preferences are kept in
 ~/Library/Application Support/ConcertPHX.
 
 Concert-PHX is free software (GPLv3; the binaries are distributed under the AGPLv3 because they include JUCE).
-Source code and documentation: https://github.com/pschopen/concertphx
+Source code and documentation: https://github.com/pschopen/concert-phx
 
 Concert-PHX comes without any warranty. It is an independent project, not affiliated with or endorsed by
 iZotope or Exponential Audio.

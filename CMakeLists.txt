@@ -67,7 +67,7 @@ endif()
 
 juce_add_plugin(ConcertPHX
     COMPANY_NAME "Concert-PHX"
-    COMPANY_WEBSITE "https://github.com/pschopen/concertphx"
+    COMPANY_WEBSITE "https://github.com/pschopen/concert-phx"
     IS_SYNTH FALSE
     NEEDS_MIDI_INPUT FALSE
     NEEDS_MIDI_OUTPUT FALSE
@@ -83,7 +83,7 @@ juce_add_plugin(ConcertPHX
     BUNDLE_ID "com.github.pschopen.concertphx"
     AU_MAIN_TYPE kAudioUnitType_Effect
     VST3_CATEGORIES Fx Reverb
-    LV2URI "https://github.com/pschopen/concertphx"
+    LV2URI "https://github.com/pschopen/concert-phx"
     MICROPHONE_PERMISSION_ENABLED TRUE
     MICROPHONE_PERMISSION_TEXT "Concert-PHX processes audio input in the standalone app.")
 

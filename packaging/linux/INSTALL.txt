@@ -11,5 +11,5 @@ and X11 (present on common desktop distributions).
 User presets, favourites and preferences are kept in ~/.config/ConcertPHX.
 
 Concert-PHX is free software (GPLv3; the binaries are distributed under the AGPLv3 because they
-include JUCE, see THIRD_PARTY_NOTICES.md). Source code: https://github.com/pschopen/concertphx
-This is a beta: please report problems at https://github.com/pschopen/concertphx/issues
+include JUCE, see THIRD_PARTY_NOTICES.md). Source code: https://github.com/pschopen/concert-phx
+This is a beta: please report problems at https://github.com/pschopen/concert-phx/issues

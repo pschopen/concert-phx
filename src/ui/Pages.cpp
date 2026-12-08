@@ -394,7 +394,7 @@ void InfoPage::paint (juce::Graphics& g)
         << "Stereo / mono-to-stereo / mono reverb with a diffused early-reflection engine,\n"
         << "envelope-shaped injection and a ten-segment recirculating tank.\n\n"
         << "Free software under the GPLv3 (binaries: AGPLv3, built with JUCE).\n"
-        << "Source code: github.com/pschopen/concertphx\n\n"
+        << "Source code: github.com/pschopen/concert-phx\n\n"
         << "Factory presets: " << (int) PresetLibrary::get().factory().size()
         << "    User presets: " << (int) PresetLibrary::get().user().size() << "\n"
         << "User data: " << PresetLibrary::appFolder().getFullPathName();
