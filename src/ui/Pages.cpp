@@ -267,7 +267,7 @@ void StorePage::resized()
 {
     // two columns: the new preset (name, keywords) on the left, the user presets on the right;
     // both bottom rows of buttons on one line
-    constexpr int rowH = 28, gap = 8, bw = 96, titleH = 20;
+    static constexpr int rowH = 28, gap = 8, bw = 96, titleH = 20;
     closeButton.setBounds (titleArea().removeFromRight (84).withSizeKeepingCentre (84, 30));
     auto r = contentArea();
     auto bottom = r.removeFromBottom (rowH);

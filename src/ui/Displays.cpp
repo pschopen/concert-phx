@@ -611,7 +611,7 @@ void TapDisplay::timerCallback()
 
 void TapDisplay::paint (juce::Graphics& g)
 {
-    constexpr float axisMs = 250.0f; // the Time control's range
+    static constexpr float axisMs = 250.0f; // the Time control's range
     auto b = getLocalBounds().toFloat();
     drawPanel (g, b, 10.0f, false);
     const juce::String caption = kind == envelope ? "ENVELOPE" : "EARLY REFLECTIONS";

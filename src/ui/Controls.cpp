@@ -164,7 +164,8 @@ void Knob::mouseDoubleClick (const juce::MouseEvent&)
     editor->setText (fx::displayText (pid, value), false);
     editor->selectAll();
     editor->grabKeyboardFocus();
-    auto finish = [this] (bool apply)
+    const juce::Component::SafePointer<Knob> self (this);
+    auto finish = [this, self] (bool apply)
     {
         if (editor == nullptr) return;
         if (apply)
@@ -173,7 +174,7 @@ void Knob::mouseDoubleClick (const juce::MouseEvent&)
             if (v >= 0.0f)
                 attachment.setValueAsCompleteGesture (param.convertFrom0to1 (v));
         }
-        juce::MessageManager::callAsync ([sp = juce::Component::SafePointer<Knob> (this)] { if (sp) { sp->editor.reset(); sp->repaint(); } });
+        juce::MessageManager::callAsync ([self] { if (self != nullptr) { self->editor.reset(); self->repaint(); } });
     };
     editor->onReturnKey = [finish] { finish (true); };
     editor->onEscapeKey = [finish] { finish (false); };

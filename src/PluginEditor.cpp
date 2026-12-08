@@ -322,7 +322,7 @@ void ConcertPHXEditor::layout()
 
     // ---- main card: knobs with their dial centres on one line, Reverb Time larger; the block from the
     // top of the large ring to the line under it sits in the middle of the card
-    constexpr int cy = 152;
+    static constexpr int cy = 152;
     auto place = [] (Knob& k, int cx, int r, bool sub = false)
     {
         const int dial = 2 * r + 10;
@@ -343,7 +343,7 @@ void ConcertPHXEditor::layout()
     for (int i = 0; i < kNumPages; ++i)
         pageButtons[i].setBounds (24, 286 + i * 40, 104, 32);
     const auto pa = kPageArea;
-    constexpr int gutter = 12, fieldH = 66;
+    static constexpr int gutter = 12, fieldH = 66;
     const float colW = (float) pa.getWidth() / 5.0f;
     auto colX = [&] (int c) { return pa.getX() + juce::roundToInt (colW * (float) c); };       // left edge of column c
     auto colC = [&] (int c) { return pa.getX() + juce::roundToInt (colW * ((float) c + 0.5f)); }; // its centre
