@@ -1,0 +1,14 @@
+Concert-PHX @VERSION@ for Windows (64 bit) - open source algorithmic reverb
+
+Installation
+  VST3:        copy the folder "Concert-PHX.vst3" to  C:\Program Files\Common Files\VST3
+  Standalone:  Concert-PHX.exe runs from any folder (choose the audio device in its options)
+
+Then let your host rescan its plugins. Windows may warn before the first start of the app
+because it is not signed: "More info" -> "Run anyway".
+
+User presets, favourites and preferences are kept in %APPDATA%\ConcertPHX.
+
+Concert-PHX is free software (GPLv3; the binaries are distributed under the AGPLv3 because they
+include JUCE, see THIRD_PARTY_NOTICES.md). Source code: https://github.com/pschopen/concertphx
+This is a beta: please report problems at https://github.com/pschopen/concertphx/issues

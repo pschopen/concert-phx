@@ -1,0 +1,43 @@
+# build output
+build/
+build-*/
+cmake-build-*/
+out/
+dist/
+CMakeUserPresets.json
+
+# JUCE is fetched by CMake (pinned version, see CMakeLists.txt); a local copy in libs/JUCE is used when present
+libs/JUCE/
+
+# IDEs / OS
+.vscode/
+.idea/
+.vs/
+*.xcodeproj/
+.DS_Store
+Thumbs.db
+__pycache__/
+.claude/
+
+# audio, raw renders and archives
+*.wav
+*.aif
+*.aiff
+*.flac
+*.raw
+*.npy
+*.zip
+*.log
+
+# local development material, not part of the release
+local/
+data/legacy/
+data/measured/
+listening/
+design/
+# tools: only the ones listed below are published, the rest are local development scripts
+tools/*
+!tools/presets/
+!tools/render/
+!tools/snapshot/
+!tools/gen_decaytable.py

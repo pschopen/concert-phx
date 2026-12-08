@@ -1,0 +1,15 @@
+Concert-PHX @VERSION@ for Linux (x86_64) - open source algorithmic reverb
+
+Installation (for your user; for all users copy to /usr/lib/vst3 and /usr/lib/lv2 instead)
+  VST3:        mkdir -p ~/.vst3 && cp -r Concert-PHX.vst3 ~/.vst3/
+  LV2:         mkdir -p ~/.lv2  && cp -r Concert-PHX.lv2 ~/.lv2/
+  Standalone:  ./Concert-PHX (ALSA; choose the audio device in its options)
+
+Then let your host rescan its plugins. Built on Ubuntu 22.04; needs ALSA, FreeType, fontconfig
+and X11 (present on common desktop distributions).
+
+User presets, favourites and preferences are kept in ~/.config/ConcertPHX.
+
+Concert-PHX is free software (GPLv3; the binaries are distributed under the AGPLv3 because they
+include JUCE, see THIRD_PARTY_NOTICES.md). Source code: https://github.com/pschopen/concertphx
+This is a beta: please report problems at https://github.com/pschopen/concertphx/issues
