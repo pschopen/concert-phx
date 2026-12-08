@@ -50,15 +50,17 @@ Get the files from the [releases page](https://github.com/pschopen/concert-phx/r
 | System | File | Contents |
 | --- | --- | --- |
 | macOS 10.13 or newer (Apple Silicon and Intel) | `Concert-PHX-<version>-macOS.pkg` | installer: Audio Unit, VST3, standalone app (selectable) |
-| Windows 10 / 11 (64 bit) | `Concert-PHX-<version>-Windows-x64.zip` | VST3, standalone app, `INSTALL.txt` |
+| Windows 10 / 11 (64 bit) | `Concert-PHX-<version>-Windows-x64-Setup.exe` | installer: VST3, standalone app (selectable) |
+| | `Concert-PHX-<version>-Windows-x64.zip` | the same without installer, with `INSTALL.txt` |
 | Linux (x86_64) | `Concert-PHX-<version>-Linux-x64.tar.gz` | VST3, LV2, standalone app, `INSTALL.txt` |
 
 The files are **not signed**:
 
 - **macOS** warns before the first start of the installer: *System Settings -> Privacy & Security* ->
   **Open Anyway**, or in Terminal `xattr -d com.apple.quarantine ~/Downloads/Concert-PHX-*-macOS.pkg`.
-- **Windows**: copy `Concert-PHX.vst3` to `C:\Program Files\Common Files\VST3`. SmartScreen may warn before
-  the first start of the app: *More info* -> *Run anyway*.
+- **Windows**: SmartScreen may warn before the first start of the installer: *More info* -> *Run anyway*. The
+  installer puts the VST3 plugin into `C:\Program Files\Common Files\VST3` and can be removed again under
+  *Settings -> Apps*. Without the installer, copy `Concert-PHX.vst3` from the zip to that folder.
 - **Linux**: copy `Concert-PHX.vst3` to `~/.vst3` and `Concert-PHX.lv2` to `~/.lv2`.
 
 User presets, favourites and preferences are kept in `~/Library/Application Support/ConcertPHX` (macOS),
@@ -101,7 +103,8 @@ sudo apt install build-essential cmake pkg-config libasound2-dev libfreetype-dev
 Artefacts: `build/ConcertPHX_artefacts/Release/{AU,VST3,LV2,Standalone}`; add `-DCONCERTPHX_COPY_AFTER_BUILD=ON`
 to install the plugins into the user plugin folders. For a universal macOS binary add
 `-DCMAKE_OSX_ARCHITECTURES="arm64;x86_64"`. Packages: `packaging/macos/build_pkg.sh <version> <artefacts dir>
-<output dir>` (macOS installer) and `packaging/make_archive.sh <windows|linux> <version> <artefacts dir>
+<output dir>` (macOS installer), `packaging/windows/build_installer.sh <version> <artefacts dir> <output dir>` (Windows
+installer, needs Inno Setup 6) and `packaging/make_archive.sh <windows|linux> <version> <artefacts dir>
 <output dir>`; `packaging/version.sh` prints the version. The GitHub workflow in `.github/workflows/build.yml`
 builds and tests all three systems and drafts a release for a tag `v*`.
 

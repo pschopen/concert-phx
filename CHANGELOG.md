@@ -29,4 +29,4 @@ First public release.
   stays when presets change, freely resizable window (75 - 300 %, 100 / 150 / 200 % in the settings; the size is
   saved with the project).
 - **Platforms**: macOS installer with Audio Unit, VST3 and standalone app (universal: Apple Silicon and Intel);
-  Windows (VST3, standalone) and Linux (VST3, LV2, standalone) as archives.
+  Windows installer (VST3, standalone; also as zip) and Linux archive (VST3, LV2, standalone).

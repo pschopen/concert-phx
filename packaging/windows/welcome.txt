@@ -1,0 +1,14 @@
+Concert-PHX - open source algorithmic reverb
+
+This installs the Concert-PHX VST3 plugin and the standalone application (choose the parts on one of the
+next pages). The VST3 plugin goes to C:\Program Files\Common Files\VST3, where every VST3 host finds it.
+
+Concert-PHX has plate, chamber and hall engines, early reflections and attack shaping, a five-band EQ with cut
+filter and 117 factory presets. User presets and preferences are kept in %APPDATA%\ConcertPHX and stay when
+Concert-PHX is uninstalled.
+
+Concert-PHX is free software (GPLv3; the binaries are distributed under the AGPLv3 because they include JUCE).
+Source code and documentation: https://github.com/pschopen/concert-phx
+
+Concert-PHX comes without any warranty. It is an independent project, not affiliated with or endorsed by
+iZotope or Exponential Audio.
