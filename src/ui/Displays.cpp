@@ -343,14 +343,17 @@ void MeterArea::paint (juce::Graphics& g)
                     eqDb += fx::eqMagnitudeDb (c, f, 48000.0);
             const double db = eqDb + (on ? filterMagDb (f) : 0.0);
             const float x = plot.getX() + (float) px;
-            const float y = juce::jlimit (plot.getY() + 1.0f, plot.getBottom() - 1.0f, yForGain ((float) db, plot));
-            const float ye = juce::jlimit (plot.getY() + 1.0f, plot.getBottom() - 1.0f, yForGain ((float) eqDb, plot));
+            // past the scale the curve leaves the plot (clipped below) instead of running flat along its edge
+            const float y = juce::jlimit (plot.getY() - 40.0f, plot.getBottom() + 40.0f, yForGain ((float) db, plot));
+            const float ye = juce::jlimit (plot.getY() - 40.0f, plot.getBottom() + 40.0f, yForGain ((float) eqDb, plot));
             if (px == 0) { total.startNewSubPath (x, y); eqOnly.startNewSubPath (x, ye); }
             else { total.lineTo (x, y); eqOnly.lineTo (x, ye); }
             fill.lineTo (x, y);
         }
         fill.lineTo (plot.getRight(), y0);
         fill.closeSubPath();
+        g.saveState(); // the curves are clipped to the plot, the points and readout are not
+        g.reduceClipRegion (plot.toNearestInt());
         g.setColour (col::accent.withAlpha (0.13f));
         g.fillPath (fill);
         if (on)
@@ -369,6 +372,7 @@ void MeterArea::paint (juce::Graphics& g)
         }
         g.setColour (on ? col::accent : col::textDim.withAlpha (0.6f)); // grey line: EQ switched off
         g.strokePath (total, juce::PathStrokeType (on ? 2.0f : 1.5f, juce::PathStrokeType::curved, juce::PathStrokeType::rounded));
+        g.restoreState();
 
         // output filter point (square, labelled with its type)
         {

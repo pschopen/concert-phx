@@ -9,7 +9,7 @@ option(CONCERTPHX_BUILD_PLUGIN "Build the plugin (needs JUCE in libs/JUCE)" ON)
 option(CONCERTPHX_BUILD_STANDALONE "Build the standalone app" ON)
 option(CONCERTPHX_COPY_AFTER_BUILD "Install plugins into the user plugin folders after building" OFF)
 
-project(CONCERTPHX VERSION 0.1.0 LANGUAGES C CXX)
+project(CONCERTPHX VERSION 0.1.1 LANGUAGES C CXX)
 set(CONCERTPHX_RELEASE_STAGE "beta")   # empty for a final release
 if(CONCERTPHX_RELEASE_STAGE)
     set(CONCERTPHX_VERSION_STRING "${PROJECT_VERSION}-${CONCERTPHX_RELEASE_STAGE}")

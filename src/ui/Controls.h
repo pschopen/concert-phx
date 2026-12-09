@@ -43,6 +43,7 @@ private:
     float value = 0.0f, dragRaw = 0.0f;
     bool stepped = true, dragging = false;
     int lastDragY = 0;
+    juce::Point<float> grabbedAt; // screen position of the cursor when the drag started
     juce::Colour labelColour = col::textDim;
     std::function<juce::String (float)> displayOverride;
     juce::String subText;

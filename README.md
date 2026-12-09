@@ -8,7 +8,7 @@
 with plate, chamber and hall engines, shaped early reflections and attack, a five-band EQ with cut filter and
 117 factory presets. It belongs to the Concert family of reverbs ([Concert7](https://github.com/pschopen/concert7)).
 
-> **Beta:** 0.1.0-beta. Please report problems in the [issue tracker](https://github.com/pschopen/concert-phx/issues).
+> **Beta:** 0.1.1-beta. Please report problems in the [issue tracker](https://github.com/pschopen/concert-phx/issues).
 
 ![Concert-PHX](doc/concertphx.png)
 

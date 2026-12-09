@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.1.1-beta
+
+- **EQ display**: where the response falls below (or rises above) the scale, the curve now leaves the graph instead of
+  running flat along its edge.
+- **Knobs**: after a drag the mouse cursor reappears exactly where it was grabbed, on all systems (on Linux it used to
+  come back somewhere else).
+
 ## 0.1.0-beta
 
 First public release.

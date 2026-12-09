@@ -124,6 +124,7 @@ void Knob::mouseDown (const juce::MouseEvent& e)
     dragging = true;
     dragRaw = value;
     lastDragY = 0;
+    grabbedAt = e.source.getScreenPosition();
     attachment.beginGesture();
     e.source.enableUnboundedMouseMovement (true);
     repaint();
@@ -146,6 +147,10 @@ void Knob::mouseUp (const juce::MouseEvent& e)
     {
         attachment.endGesture();
         e.source.enableUnboundedMouseMovement (false);
+        // the hidden cursor still travels on some systems (Linux) and JUCE only puts it back
+        // inside the knob, so return it to exactly where the drag started
+        auto source = e.source; // setScreenPosition is not const
+        source.setScreenPosition (grabbedAt);
     }
     dragging = false;
     repaint();
